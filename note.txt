@@ -5,11 +5,11 @@ Files here can be modified, new, or untracked.
 Example: You edit main.py.
 
 2. Staging Area (Index): A preparation area before committing.You choose which changes to include in the next commit.
-Files are added here using git add.
+Files are added here using  "git add"
 
 3.Local Repository :Stores committed snapshots of your project on your machine.
 Created using git commit. we use git commit -m " Message"         for committing
-You can view history with git log.
+You can view history with "git log"
 
 4.Remote Repository: A repository hosted online (e.g., GitHub, GitLab, Bitbucket).Used for collaboration and backup.
 Changes are sent using git push and received using git pull
@@ -21,3 +21,10 @@ to create a new branch in git we use "git branch branch-name" command
 to switch to a branch in git we use "git switch -c branch-name" command
 to List branches: "git branch" command is used
 to See current branch: "git status" command is used
+
+
+there are 2 states of files in git
+tracked and untracked
+to view the state of the file we use "git status" commmand
+
+tracked files are further divided into unmodified, modified and staged
