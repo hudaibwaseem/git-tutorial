@@ -41,3 +41,10 @@ git ignore iss used to ignore the files which contain some sensitive information
 git restore --staged <filename> os used to restore the file from staging area into our working directory 
 
 git mv first.file second.file is used to rename first file to second
+
+
+git diff command is used to find the differences between or the chages maded in the file 
+
+
+The git commit --amend command is used to modify the most recent commit.
+

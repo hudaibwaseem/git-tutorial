@@ -1,0 +1,11 @@
+git reset and git revert command is used to undo the changes 
+Feature 	                   git reset	                                                   git revert
+Changes History?	   Yes, it rewrites the commit history.	                     No, it preserves the original history.
+Creates New Commit?	   No, it moves the branch pointer.	                         Yes, it creates a new commit that reverses changes.
+Use Case	           Undoing local, unpublished changes on a private branch.	 Undoing changes on a shared, public branch.
+Safety	              More destructive; can lead to lost work if not careful.    Safer for collaborative projects as it doesn't cause conflicts with team members' histories.
+
+
+Use git revert when you need to undo a problematic commit that has already been shared with others (e.g., pushed to a remote repository or a shared branch).
+
+Use git reset when you are working on a private, local branch and have not yet shared your commits with anyone else.
