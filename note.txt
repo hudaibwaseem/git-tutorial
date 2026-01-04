@@ -37,3 +37,7 @@ git log command is use to view different commiits in the projects with their ids
 
 
 git ignore iss used to ignore the files which contain some sensitive information such as authentication tokens, password 
+
+git restore --staged <filename> os used to restore the file from staging area into our working directory 
+
+git mv first.file second.file is used to rename first file to second
