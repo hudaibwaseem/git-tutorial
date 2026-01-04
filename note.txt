@@ -28,3 +28,12 @@ tracked and untracked
 to view the state of the file we use "git status" commmand
 
 tracked files are further divided into unmodified, modified and staged
+
+
+
+
+git log command is use to view different commiits in the projects with their ids 
+
+
+
+git ignore iss used to ignore the files which contain some sensitive information such as authentication tokens, password 
