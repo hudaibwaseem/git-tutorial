@@ -1,3 +1,10 @@
 ** git branch** commmand is used to see the list of branches 
 **git switch -c branch-name** command is used to create a new branch and switch
 **git checkout -b branch-name** is also used to create a branch and switch
+to synchronize the work work in new brnch with the main branch we use the concept of merging 
+to merge branches the best approach is to switch to main branch in the working directory then pull the latest changes from the main branch 
+so that all the remote changes are synchronized then we merge the main into second branch and push he code
+1 **git switch main**
+2 **git pull origin main**
+3** git merge second-branch**
+4 **git push origin main**
